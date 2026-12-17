@@ -28,6 +28,8 @@ def validate(text: str) -> None:
     words = len(text.split())
     if not 1 <= words <= MAX_WORDS:
         raise ValueError(f"word cap violated: {words} words")
+    if "two hours late" not in text.lower():
+        raise ValueError("excuse must own the two hours")
 
 
 def main() -> None:
